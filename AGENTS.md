@@ -24,3 +24,7 @@ Consult these guides before working on related tasks:
 - [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
 - [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
 - [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+
+## Plans and context
+
+Read `docs/context.md` before starting work. Build only plans in `docs/plans/` whose status is `approved`, one plan step per pull request, and update the plan's status when you open and when you finish the PR. Interactive or 3D work follows its brief in `docs/briefs/`. See `docs/README.md` for how the folder works.
