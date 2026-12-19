@@ -24,6 +24,7 @@ Make https://lmedeiros-leiman.github.io/ the place where clients find Leonardo M
 | Contact options: email, WhatsApp, LinkedIn. | 2026-12-18 |
 | Services offered: web apps & sites; backend, APIs & integrations; automation & AI; servers, IT & support. | 2026-12-18 |
 | Plans are written with a planning model and stored in `docs/`; Codex Astra builds them. Nothing is built without an approved plan. | 2026-12-19 |
+| 3D means Three.js hero sections and components on the real pages (see `plans/002-threejs-hero-and-components.md`), loaded after the content. Not a game or a fully 3D site. | 2026-12-19 |
 
 ## Still missing (Leonardo to provide)
 
@@ -44,6 +45,10 @@ Public repos that can link to code:
 - GoogleButMine, CardioTracker, RinhaBackend2026 (C#), conjunto-dou-cli (Python), plataforma-cursos-grpc (C#).
 
 Work already written up as posts: the BeeBeep LAN messenger and the SPED converter.
+
+## Someday ideas
+
+- A small playable 3D piece (a game-like portfolio corner or demo page). Not planned; revisit after plan 002 ships.
 
 ## Rules for anyone building here
 

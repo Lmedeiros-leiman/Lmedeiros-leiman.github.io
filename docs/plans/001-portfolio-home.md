@@ -9,7 +9,7 @@ Turn `/` into a page that sells Leonardo as a freelance developer, while keeping
 
 ## Out of scope
 
-- 3D or heavy motion. That is a separate plan with its own brief (see [`../briefs/TEMPLATE.md`](../briefs/TEMPLATE.md)), built on top of this page once it works without it.
+- 3D. Three.js hero and components are [plan 002](002-threejs-hero-and-components.md), built on top of this page once it works without them. Leave room in the hero for a canvas behind the text.
 - Translating blog posts.
 - Contact forms or anything that needs a server.
 
@@ -61,7 +61,6 @@ Done when: build passes, both `/` and `/pt/` render with their own text, and the
 ## Open questions
 
 - **The pitch.** "All sorts of computer work" tells a buyer what you'll accept, not what to hire you for. Suggested lead: one problem you solve, for example "I build web tools and connect the systems your business already uses", with the four services underneath and servers/IT support lower down. Which line do you want?
-- **Where 3D goes.** Recommendation: keep this page fast and readable, and put the fancy 3D work on its own demo page (a later plan), linked from Selected work with a still image or short preview. Alternative: a light 3D touch on the hero, loaded after the text. Which do you prefer?
 - Should the old photo appear in the hero or About section?
 - Which five or six projects go in Selected work?
 - Prices or "starting at" ranges on the page, or "ask for a quote" only?
